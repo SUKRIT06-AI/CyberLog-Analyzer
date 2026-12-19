@@ -1,0 +1,34 @@
+Dec 05 07:58:20 ubuntu-srv sshd[1001]: Accepted password for erin from 192.168.1.50 port 52001 ssh2
+Dec 05 07:58:20 ubuntu-srv sshd[1001]: pam_unix(sshd:session): session opened for user erin by (uid=0)
+Dec 05 08:30:12 ubuntu-srv sshd[1042]: Failed password for erin from 192.168.1.50 port 52120 ssh2
+Dec 05 08:30:19 ubuntu-srv sshd[1042]: Failed password for erin from 192.168.1.50 port 52120 ssh2
+Dec 05 08:30:31 ubuntu-srv sshd[1042]: Accepted password for erin from 192.168.1.50 port 52120 ssh2
+Dec 05 09:10:05 ubuntu-srv sshd[1077]: Accepted publickey for frank from 10.0.0.8 port 44100 ssh2
+Dec 05 09:55:40 ubuntu-srv sudo:    frank : TTY=pts/1 ; PWD=/home/frank ; USER=root ; COMMAND=/bin/systemctl restart nginx
+Dec 05 11:02:33 ubuntu-srv sshd[1120]: Accepted password for grace from 192.168.1.61 port 53310 ssh2
+Dec 05 12:44:10 ubuntu-srv sshd[1150]: Invalid user admin from 203.0.113.9 port 41002
+Dec 05 12:44:12 ubuntu-srv sshd[1150]: Failed password for invalid user admin from 203.0.113.9 port 41002 ssh2
+Dec 05 12:44:15 ubuntu-srv sshd[1152]: Failed password for root from 203.0.113.9 port 41010 ssh2
+Dec 05 12:44:19 ubuntu-srv sshd[1154]: Failed password for root from 203.0.113.9 port 41018 ssh2
+Dec 05 12:44:24 ubuntu-srv sshd[1156]: Failed password for root from 203.0.113.9 port 41026 ssh2
+Dec 05 12:44:30 ubuntu-srv sshd[1158]: Failed password for root from 203.0.113.9 port 41034 ssh2
+Dec 05 12:44:37 ubuntu-srv sshd[1160]: Failed password for root from 203.0.113.9 port 41042 ssh2
+Dec 05 12:44:45 ubuntu-srv sshd[1162]: Failed password for root from 203.0.113.9 port 41050 ssh2
+Dec 05 12:44:54 ubuntu-srv sshd[1164]: Failed password for root from 203.0.113.9 port 41058 ssh2
+Dec 05 12:45:04 ubuntu-srv sshd[1166]: Failed password for root from 203.0.113.9 port 41066 ssh2
+Dec 05 12:45:10 ubuntu-srv sshd[1166]: Connection closed by 203.0.113.9 port 41066 [preauth]
+Dec 05 13:20:48 ubuntu-srv sshd[1201]: Accepted password for grace from 192.168.1.61 port 53777 ssh2
+Dec 05 14:35:09 ubuntu-srv sshd[1240]: Failed password for frank from 10.0.0.8 port 44350 ssh2
+Dec 05 14:35:17 ubuntu-srv sshd[1240]: Accepted password for frank from 10.0.0.8 port 44350 ssh2
+Dec 05 16:02:51 ubuntu-srv CRON[1288]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 05 16:02:51 ubuntu-srv CRON[1288]: pam_unix(cron:session): session closed for user root
+Dec 05 17:40:22 ubuntu-srv sshd[1310]: Accepted publickey for erin from 192.168.1.50 port 52900 ssh2
+Dec 05 22:15:30 ubuntu-srv sshd[1345]: Failed password for grace from 192.168.1.61 port 54001 ssh2
+Dec 05 22:15:38 ubuntu-srv sshd[1345]: Accepted password for grace from 192.168.1.61 port 54001 ssh2
+Dec 06 03:12:44 ubuntu-srv sshd[1402]: Accepted publickey for frank from 10.0.0.15 port 45200 ssh2
+Dec 06 03:12:44 ubuntu-srv sshd[1402]: pam_unix(sshd:session): session opened for user frank by (uid=0)
+Dec 06 03:40:10 ubuntu-srv sshd[1402]: pam_unix(sshd:session): session closed for user frank
+Dec 06 08:05:19 ubuntu-srv sshd[1450]: Accepted password for erin from 192.168.1.50 port 52333 ssh2
+Dec 06 09:30:02 ubuntu-srv sshd[1488]: Accepted password for grace from 192.168.1.61 port 54210 ssh2
+this line is not a valid log entry
+Dec 06 10:12:44 ubuntu-srv sshd[1502]: Accepted password for frank from 10.0.0.8 port 44900 ssh2

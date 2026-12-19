@@ -1,0 +1,2 @@
+# CyberLog Analyzer uses only the Python standard library.
+# Python 3.8 or newer is required. No packages need to be installed.
