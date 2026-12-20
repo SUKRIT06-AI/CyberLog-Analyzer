@@ -8,7 +8,7 @@ Made by Sukrit Pandey, Mechatronics and Automation Engineering, IIIT Bhagalpur.
 
 ## How this was built
 
-This is a learning project. I am using it to learn how attacks look in logs by reading the code, running the tests and changing the thresholds to see what happens.
+This is a learning project. I am using it to learn how attacks look in logs, running the tests and changing the thresholds to see what happens.
 
 ## What it does
 
